@@ -36,6 +36,8 @@
       /* Projects */
       'projects.title'            : 'Projects',
       'projects.sub'              : 'A selection of recent work',
+      'projects.blackbeards.desc' : 'Adults-only resort in Costambar, Puerto Plata — rooms, amenities, events and online reservations',
+      'projects.freelotty.desc'   : 'Free-to-play daily number draw — pick 6 numbers, unlock tickets and win prizes paid via PayPal',
       'projects.zonapaisa.desc'   : 'Tourism directory and community for Medellín and the Paisa region — venues, events and reviews',
       'projects.dreamcityre.desc' : 'Real estate brokerage for the Dominican north coast — Sosúa, Cabarete and Puerto Plata',
       'projects.dreamcitycorp.desc': 'Corporate site for a developer of residential communities and resorts in Puerto Plata',
@@ -114,6 +116,8 @@
       /* Projects */
       'projects.title'            : 'Proyectos',
       'projects.sub'              : 'Una selección de trabajos recientes',
+      'projects.blackbeards.desc' : 'Resort solo para adultos en Costambar, Puerto Plata — habitaciones, amenidades, eventos y reservas en línea',
+      'projects.freelotty.desc'   : 'Sorteo diario gratuito — elige 6 números, desbloquea tu ticket y gana premios pagados por PayPal',
       'projects.zonapaisa.desc'   : 'Directorio turístico y comunidad de Medellín y la Zona Paisa — lugares, eventos y reseñas',
       'projects.dreamcityre.desc' : 'Corredora inmobiliaria de la costa norte dominicana — Sosúa, Cabarete y Puerto Plata',
       'projects.dreamcitycorp.desc': 'Sitio corporativo de una desarrolladora de comunidades residenciales y resorts en Puerto Plata',
